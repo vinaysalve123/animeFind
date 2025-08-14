@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;600&display=swap');
+
+.card img {
+    width: 150px;
+    padding-bottom: 30px;
+}
+
+.card {
+    font-family: 'Maven Pro', sans-serif;
+    color: #696969;
+    bottom: 0;
+    transition: 0.4s;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    height: 270px;
+    border-radius: 25px;
+    border: white;
+    border-bottom: 5px solid transparent;
+    white-space: nowrap;
+    background: linear-gradient(white, white) padding-box,
+              linear-gradient(to right, rgba(84, 135, 245, 0.575),  rgba(255, 186, 209, 0.808)) border-box;
+}
+
+.card:hover{
+    bottom: 10px;
+    background: rgba(226, 233, 253, 0.61);
+    border-bottom: 6px solid #788cffce ;
+    border-radius: 40px;
+    -webkit-box-shadow: 16px 14px 35px 5px rgba(255, 225, 238, 0.678);
+    -moz-box-shadow: 16px 14px 35px 5px rgba(255, 225, 238, 0.678);
+    box-shadow: 16px 14px 35px 5px rgba(255, 225, 238, 0.678);
+}
+

@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;500;600;700&display=swap');
+
+.anime-container {
+    background-image: url("../images/background.png");
+    background-repeat: repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    font-weight: 300;
+    border-radius: 25px;
+    padding-bottom: 100px;
+}
+
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0 50px;
+}
+
+.info {
+    height: 600px;
+    padding: 20px;
+    width: 420px;
+}
+
+.info-container .jpg,  .info-container .info, .info-container .container{
+    list-style: none;
+    margin: 0 30px;
+    white-space:normal;
+    background: rgba(147, 194, 255, 0.829);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.125);  
+    filter: drop-shadow(0 30px 10px rgba(0,0,0,0.125));
+    -webkit-box-shadow: 0px 0px 10px 3px #ffcbefb9;
+    -moz-box-shadow: 0px 0px 10px 3px #ffcbefb9;
+    box-shadow: 0px 0px 10px 3px #ffcbefb9;
+    
+}
+
+.info-container li:first-child {
+    background: none;
+}
+
+.anime-container .info-container .jpg img {
+    border-radius: 25px;
+    width: 386px;
+    height: 600px;
+}
+
+.anime-container .info p{
+    padding: 4px;
+    white-space: break-spaces;
+}
+
+.anime-container .info p span:first-child {
+    font-weight: 600;
+}
+
+.anime-container .info p span:last-child {
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+.info-container ul .description {
+    background-color: rgba(127, 168, 255, 0.425);
+    margin: 0;
+    padding: 20px;
+}
+
+.info-container ul .description p{
+    font-family: 'Open Sans', sans-serif;
+}
+
+.container {
+    width: 840px;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+li.nav-item {
+    background: none;
+    background-color: transparent;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.nav-tabs {
+    border-color: #fff;
+}
+.nav-tabs .nav-item {
+    padding-left:10px;
+}
+
+.nav-link {
+    color: #000;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #000;
+}
+    
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active{
+    /* active */
+    border: 1px solid #fff;
+    color: #fff;
+    background: #67b3ff;
+    background: linear-gradient(to left, #79bcff 0%, #ffa9e5 100%);
+    transition: all 0.3s;
+}
+
+.desc p {
+    padding: 10px 30px;
+}
+
+
+.container .carousel-inner img{
+    margin-left: 50px;
+    width: 300px;
+    height: 400px;
+    border-radius: 0;
+    
+}
+
+.carousel-caption {
+    display: flex;
+    flex-direction: column;
+}
+
+.carousel-caption h3, .carousel-caption p{
+    background-color: rgba(0, 0, 0, 0.411);
+    margin-bottom: 5px;
+    padding: 3px 15px;
+    white-space: nowrap;
+    align-self: center;
+    border-radius: 20px;
+}
+
+.carousel.slide {
+    width: 400px;
+    margin: 50px 0 0 180px;
+
+}
+
+.title {
+    align-self: flex-start;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin: 30px 0 10px 100px;
+    border-radius: 25px;
+    padding: 30px;
+}
+
+.title button {
+    margin-right: 30px;
+}
+
+.title h1 {
+    background: #67b3ff;
+    background: linear-gradient(to left, #79bcff 0%, #ffa9e5 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@media screen and (max-width: 1700px) {
+    .anime-container .container {
+        width: 400px;
+    }
+
+    .carousel.slide {
+        margin: 50px 0 0 70px;
+    }
+
+    .container .carousel-inner img {
+        width: 210px;
+        height: 280px;
+        margin-left: 0px;
+    }
+
+    .carousel.slide {
+        width: 200px;
+    }
+
+    .carousel-caption {
+        padding: 10px;
+    }
+
+    .carousel-caption h3, .carousel-caption p {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+
+    .anime-container .info-container .jpg img {
+        width: 300px;
+        height: 495px;
+    }
+
+    .anime-container .info-container li {
+        margin: 0 15px;
+    }
+
+    .info {
+        width: 300px;
+        height: 500px;
+    }
+    
+    .info p {
+        margin-bottom: 3px;
+        padding: 2px;
+    }
+}
+
+@media screen and (max-width: 1080px) {
+    .info-container {
+         flex-wrap: wrap;
+         margin: 0 15px;
+         align-items: center;
+     }
+
+    .anime-container .info-container li {
+        margin-bottom: 50px;
+    }
+
+    .anime-container { padding: 0;}
+
+    .anime-container .title {
+        margin: 30px 15px;
+        align-self: center;
+        align-items: center;
+        padding: 0;
+    }
+
+    .anime-container .title h1 {
+        font-size: 2rem;
+    }
+
+    .carousel.slide {
+        margin-left: 80px;
+        margin-top: 30px;
+    }
+
+    .anime-container .info-container li.nav-item {
+        margin-bottom: 0;
+    }
+}
+
+@media screen and (max-width: 570px) {
+    .anime-container .info-container {
+        flex-direction: column;
+    }
+
+    .anime-container .info-container .jpg img {
+        width: 220px;
+        height: 330px;
+    }
+
+    .info {
+        width: 250px;
+        height: 550px;
+    }
+
+    .anime-container .info-container li {
+        margin-bottom: 30px;
+    }
+}
+
+@media screen and (max-width: 470px) {
+    .anime-container .info-container li.container {
+        width: 280px;
+    }
+
+    .anime-container .info-container li.container p {
+        padding: 10px;
+    }
+
+    .anime-container .title h1 {
+        font-size: 1.8rem;
+    }
+
+    .nav-tabs {
+        flex-wrap: nowrap;
+        font-size: 0.8rem;
+    }
+
+    .nav-tabs li.nav-item {
+        margin: 0;
+    }
+
+    .carousel.slide {
+        margin-left: 18px;
+    }
+}
