@@ -8,4 +8,4 @@ AnimeFind is an anime discovery website built with React.js and Jikan API.
 - Search for animes
 - View Anime details and info
 
-### https://animefind.netlify.app/
+### https://anime-find.vercel.app/
